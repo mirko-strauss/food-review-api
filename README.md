@@ -4,6 +4,8 @@ A REST API where users can register, log in, add restaurants and write reviews. 
 
 Built as part of the *Software Engineering & AI* program at WBS Coding School (module: Web Development with Flask). The code has detailed comments (in German) explaining each step.
 
+![FoodReview API: request and response](docs/images/api-demo.jpg)
+
 ## Features
 
 - **User registration and login** (`/auth/register`, `/auth/login`)
